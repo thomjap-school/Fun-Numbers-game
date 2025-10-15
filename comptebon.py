@@ -1,14 +1,18 @@
 import random
+import sys
 
 def leboncompte():
-    nombre = random.randint(1, 9999)
+    nombre = random.randint(1, 999)
     lst = [random.randint(1, 10) for _ in range(3)] + [random.randint(11, 99) for _ in range(2)]
 
     print(f"Objectif : atteindre {nombre} avec ces nombres : {lst}")
 
     while len(lst) > 1:
         print(f"\nNombres disponibles : {lst}")
+
         operation = input("Choisissez une opération (+, -, *, /) : ")
+        if operation not in ['+', '-', '*', '/']:
+            print("Opération invalide.")
 
         try:
             choix_1 = int(input("Premier nombre (1 - {}): ".format(len(lst))))
@@ -41,12 +45,10 @@ def leboncompte():
         lst.append(app)
         print(f"Résultat ajouté : {app}")
 
-    # Fin de partie
-    print(f"\nRésultat final : {lst[0]}")
     if round(lst[0]) == nombre:
-        print("🎉 Bravo, c'est le bon compte !")
+        return("🎉 Bravo, c'est le bon compte !")
     else:
-        print(f"Dommage, tu étais à {abs(lst[0] - nombre)} du bon compte ({nombre}).")
+        return(f"Dommage, tu étais à {abs(lst[0] - nombre)} du bon compte ({nombre}).")
 
 def addition(a: int, b: int) -> int:
     return a + b
@@ -63,4 +65,9 @@ def division(a: int, b: int):
         return a
     return a / b
 
-leboncompte()
+if __name__ == "__main__":
+    try:
+        print(leboncompte())
+    except KeyboardInterrupt:
+        print("\nInterruption détectée. Arrêt du programme.")
+        sys.exit()
