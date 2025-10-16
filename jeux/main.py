@@ -32,12 +32,17 @@ if __name__ == "__main__":
         except ValueError:
             print("Ce n'est pas un int.")
 
-        if option == 1:
-            print(comptebon.leboncompte(hard))
-        elif option == 2:
-            print(justeprix.juste_prix(hard))
-        else:
-            print("C'est pas compris entre 1 et 2")
+        while True:
+            if option == 1:
+                print(comptebon.leboncompte(hard))
+                break
+
+            elif option == 2:
+                print(justeprix.juste_prix(hard))
+                break
+
+            else:
+                print("C'est pas compris entre 1 et 2")
 
     except KeyboardInterrupt:
         print("\nInterruption détectée. Arrêt du programme.")
