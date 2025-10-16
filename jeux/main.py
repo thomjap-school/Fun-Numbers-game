@@ -1,6 +1,7 @@
 import comptebon
 import justeprix
 import sys
+import time
 
 
 if __name__ == "__main__":
@@ -19,10 +20,11 @@ if __name__ == "__main__":
                     hard = 1000
                     break
                 elif difficult == "hard":
-                    hard = 20000
+                    hard = 9999
                     break
                 else:
                     print("erreur de frappe ? Veuillez réessayer")
+                    time.sleep(1)
 
         except ValueError:
             print("Ce n'est pas un int.")

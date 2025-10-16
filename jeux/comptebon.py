@@ -82,9 +82,9 @@ def leboncompte(difficulty):
         print(f"Résultat ajouté : {app}")
 
     if round(lst[0]) == nombre:
-        return ("🎉 Bravo, c'est le bon compte !")
+        return ("🎉 \033[92mBravo !\033[0m, c'est le bon compte !")
     else:
-        return (f"Dommage, tu étais à {abs(lst[0] - nombre)} \
+        return (f"\033[91mDommage\033[0m, tu étais à {abs(lst[0] - nombre)} \
                 du bon compte ({nombre}).")
 
 
