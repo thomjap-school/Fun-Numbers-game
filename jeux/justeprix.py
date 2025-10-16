@@ -3,11 +3,12 @@ import time
 import sys
 
 
-def juste_prix():
+def juste_prix(difficulty):
     '''
     Fonction permettant d'exécuter un juste prix
     '''
-    prix = random.randint(1, 99999)
+    print(f"Votre difficulté est comprise entre 1 à {difficulty}")
+    prix = random.randint(1, difficulty)
 
     while True:
         try:
