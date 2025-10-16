@@ -11,6 +11,7 @@ def juste_prix(difficulty):
     Fonction permettant d'exécuter un juste prix
     '''
     print(f"Votre difficulté est comprise entre 1 à {difficulty}")
+    time.sleep(1)
     prix = random.randint(1, difficulty)
 
     while True:
