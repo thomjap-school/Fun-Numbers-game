@@ -4,6 +4,9 @@ import sys
 import time
 
 
+__author__ = "guerni_t"
+
+
 if __name__ == "__main__":
     try:
         print("Choississez votre jeux.")
@@ -19,7 +22,7 @@ if __name__ == "__main__":
                 elif difficult == "moyen":
                     hard = 1000
                     break
-                elif difficult == "hard":
+                elif difficult == "difficile":
                     hard = 9999
                     break
                 else:

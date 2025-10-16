@@ -23,6 +23,9 @@ import random
 import sys
 
 
+__author__ = "guerni_t"
+
+
 def leboncompte(difficulty):
     '''
     Lance une partie du jeu "Le compte est bon".
@@ -52,6 +55,7 @@ def leboncompte(difficulty):
         try:
             choix_1 = int(input("Premier nombre (1 - {}): ".format(len(lst))))
             choix_2 = int(input("Deuxième nombre (1 - {}): ".format(len(lst))))
+
         except ValueError:
             print("Entrée invalide.")
             continue
@@ -66,12 +70,16 @@ def leboncompte(difficulty):
 
         if operation == "+":
             app = addition(a, b)
+
         elif operation == "-":
             app = soustraction(a, b)
+
         elif operation == "*":
             app = multiplier(a, b)
+
         elif operation == "/":
             app = division(a, b)
+
         else:
             print("Opération invalide.")
             lst.append(a)
